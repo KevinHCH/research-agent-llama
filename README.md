@@ -86,7 +86,3 @@ Manage configuration settings.
 **Options:**
 - `--show`: Display current configuration
 - `--set-model`: Change default AI model
-
-## 📝 License
-
-MIT License - see [LICENSE](LICENSE) file for details.
